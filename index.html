@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Extensions Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <!-- Branding Bar -->
+    <div class="branding-bar">
+      <div class="branding-left">
+        <img src="./assets/images/logo.svg" alt="Logo" class="logo-img" />
+        
+      </div>
+      <button class="theme-toggle" id="theme-toggle">
+        <img src="./assets/images/icon-moon.svg" alt="Toggle Theme" id="theme-icon" />
+      </button>
+    </div>
+
+    <!-- Header row -->
+    <div class="header-row">
+      <h2 class="title">Extensions List</h2>
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="inactive">Inactive</button>
+      </div>
+    </div>
+
+        <div class="extensions-grid" id="extensionsList">
+      <!-- Sample Card -->
+      <div class="extension-card active">
+        <div class="icon">
+          <img src="./assets/images/logo-devlens.svg" alt="DevLens Icon">
+        </div>
+        <div class="info">
+          <h3>DevLens</h3>
+          <p>Quickly inspect page layouts and visualize element boundaries.</p>
+        </div>
+        <div class="controls">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="extension-card inactive">
+        <div class="icon">
+          <img src="./assets/images/logo-style-spy.svg" alt="SpeedBoost Icon">
+        </div>
+        <div class="info">
+          <h3>StyleSpy</h3>
+          <p>Instanly analyze and copy CSS from any webpage element</p>
+        </div>
+        <div class="controls">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+       <div class="extension-card inactive">
+        <div class="icon">
+          <img src="./assets/images/logo-speed-boost.svg" alt="SpeedBoost Icon">
+        </div>
+        <div class="info">
+          <h3>SpeedBoost</h3>
+          <p>Optimizes browser resource usage to accelerate page loading.</p>
+        </div>
+        <div class="controls">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="extension-card inactive">
+        <div class="icon">
+          <img src="./assets/images/logo-json-wizard.svg" alt="SpeedBoost Icon">
+        </div>
+        <div class="info">
+          <h3>JSONWizard</h3>
+          <p>Formats, Validates and prttifies JSON responses in-browser</p>
+        </div>
+        <div class="controls">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="extension-card inactive">
+        <div class="icon">
+          <img src="./assets/images/logo-tab-master-pro.svg" alt="SpeedBoost Icon">
+        </div>
+        <div class="info">
+          <h3>TabMaster Pro</h3>
+          <p>Organizes browser tabs into groups and sessions</p>
+        </div>
+        <div class="controls">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="extension-card inactive">
+        <div class="icon">
+          <img src="./assets/images/logo-viewport-buddy.svg" alt="SpeedBoost Icon">
+        </div>
+        <div class="info">
+          <h3>viewportBuddy</h3>
+          <p>Simulates various screen resolutions directly within the browser</p>
+        </div>
+        <div class="controls">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="extension-card inactive">
+        <div class="icon">
+          <img src="./assets/images/logo-markup-notes.svg" alt="SpeedBoost Icon">
+        </div>
+        <div class="info">
+          <h3>Markup Notes</h3>
+          <p>enable annotations and notes directly onto webpages for collaboratives debugging</p>
+        </div>
+        <div class="controls">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="extension-card inactive">
+        <div class="icon">
+          <img src="./assets/images/logo-grid-guides.svg" alt="SpeedBoost Icon">
+        </div>
+        <div class="info">
+          <h3>GridGuides</h3>
+          <p>Overlay customizable grids and allignment guides on any webpage</p>
+        </div>
+        <div class="controls">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="extension-card inactive">
+        <div class="icon">
+          <img src="./assets/images/logo-palette-picker.svg" alt="SpeedBoost Icon">
+        </div>
+        <div class="info">
+          <h3>Palette Picker</h3>
+          <p>Instantly extracts color palettes from any webpage</p>
+        </div>
+        <div class="controls">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <div class="extension-card inactive">
+        <div class="icon">
+          <img src="./assets/images/logo-link-checker.svg" alt="SpeedBoost Icon">
+        </div>
+        <div class="info">
+          <h3>LinkChecker</h3>
+          <p>Scans and highlights broken links on any page</p>
+        </div>
+        <div class="controls">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+         <div class="extension-card inactive">
+        <div class="icon">
+          <img src="./assets/images/logo-dom-snapshot.svg" alt="SpeedBoost Icon">
+        </div>
+        <div class="info">
+          <h3>DOM Snapshot</h3>
+          <p>Capture and export DOM structures quickly</p>
+        </div>
+        <div class="controls">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+         <div class="extension-card inactive">
+        <div class="icon">
+          <img src="./assets/images/logo-console-plus.svg" alt="SpeedBoost Icon">
+        </div>
+        <div class="info">
+          <h3>ConsolePlus</h3>
+          <p>Enhanced developer console with advanced filtering and logging</p>
+        </div>
+        <div class="controls">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+      <!-- Add more cards similarly -->
+    </div>
+  </div>
+
+  <script src="script.js"></script>
